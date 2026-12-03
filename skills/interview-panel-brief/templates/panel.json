@@ -1,0 +1,51 @@
+{
+  "title": "Example Corp panel brief",
+  "subtitle": "Example Corp, Engineering, requisition 00000 · Round 1, Mon 4 Jan 2027",
+  "company": "Example Corp",
+  "sources_checked": "date you checked the sources",
+  "schedule_columns": ["Time (UTC)", "Interviewer", "Role"],
+  "schedule": [
+    ["15:00–15:45", "Jane Example", "Engineering Manager"],
+    ["15:45–16:30", "Sam Sample", "Not found; title to confirm"]
+  ],
+  "note": "Public professional information only. Titles differ between sources, so the newest primary source is used and differences are noted.",
+  "people": [
+    {
+      "slot": "Interview 1 · 15:00–15:45 UTC",
+      "name": "Jane Example",
+      "aka": "",
+      "title": "Engineering Manager, Example Corp (company page)",
+      "linkedin": null,
+      "background": [
+        "Item from a primary source (company bio or event page)."
+      ],
+      "work": [
+        "Talk or article, with date. Mark snippet-only items “(search summary)”."
+      ],
+      "prep": [
+        "What they will probe, which of your stories fits, one likely question."
+      ],
+      "caveat": "Which items came only from search summaries; title differences.",
+      "sources": [
+        ["Example Corp team page", "https://example.com/team/jane-example"]
+      ]
+    },
+    {
+      "slot": "Interview 2 · 15:45–16:30 UTC",
+      "name": "Sam Sample",
+      "aka": "Spelling as given in the invite; not confirmed",
+      "title": "Title not found",
+      "linkedin": null,
+      "background": [
+        "No public professional page found. Variants searched: …",
+        "**Possible lead, not a match:** …"
+      ],
+      "work": [],
+      "prep": [
+        "Confirm title with the recruiter or the invite's email signature."
+      ],
+      "caveat": "",
+      "sources": []
+    }
+  ]
+}

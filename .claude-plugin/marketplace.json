@@ -1,0 +1,11 @@
+{
+  "name": "job-hunt-toolkit",
+  "owner": { "name": "job-hunt-toolkit maintainers" },
+  "plugins": [
+    {
+      "name": "job-hunt-toolkit",
+      "source": "./",
+      "description": "Two skills for your own job search: job-search (background, target roles, role search, tailored resume) and interview-panel-brief (sourced PDF brief on your interview panel)."
+    }
+  ]
+}
