@@ -1,6 +1,6 @@
 {
   "name": "job-hunt-toolkit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Two skills for your own job search: job-search (background, target roles, role search, tailored resume) and interview-panel-brief (sourced PDF brief on your interview panel).",
   "license": "MIT"
 }

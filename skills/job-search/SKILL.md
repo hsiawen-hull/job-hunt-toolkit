@@ -67,6 +67,12 @@ each example ask what draws them to it and what would rule a role out.
   to certain states, time zones or a country), and willingness to travel to an office or for
   onboarding.
 
+**Early-career candidates** (students, recent graduates, career changers with little direct
+experience): suggest they keep hybrid and in-person roles in scope, not just remote. Remote
+postings draw applicants from a whole country or more, while a hybrid or in-person role draws
+mostly from within commuting distance, so the applicant pool is likely smaller and a newer
+candidate stands out more. Present this as advice; the user's stated preference decides.
+
 Record the home base at city or region level only, never a street address. Keep it in the
 working folder; don't send it anywhere beyond what a careers-site location filter needs.
 
@@ -98,7 +104,9 @@ work modes and commute limit, deal-breakers. Have the user confirm it.
    caps results).
 4. Show the user a short ranked list: fit against the target profile, location and work-mode
    fit (within commute limit, remote-eligible from their state, or relocation needed), gaps
-   they would need to address, and anything that rules a role out. No research on recruiters
+   they would need to address, and anything that rules a role out. For an early-career
+   candidate, don't rank remote roles above comparable hybrid or in-person roles within their
+   commute limit; note that the local roles likely face less competition. No research on recruiters
    or staff here; people research belongs to `interview-panel-brief`, and only once an
    interview is scheduled.
 5. Refine with the user: drop, add, change keywords or companies, and search again. Record
