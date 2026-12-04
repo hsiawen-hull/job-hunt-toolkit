@@ -164,7 +164,7 @@ page in under a minute. Accuracy rules decide *what* goes on the page; they are 
   it once, not hedging every line. Scope a home lab once, in its heading ("Home lab: …"),
   instead of tagging each skill "(lab)".
 - **No defensive or tangled sentences.** If a line needs a colon, parentheses and a
-  qualifier to be accurate, rewrite it as a simpler, smaller claim. *Not* "Scanned 73
+  qualifier to be accurate, rewrite it as a simpler, smaller claim. *Not* "Scanned 40
   sites as one of a team of 5, each scanning individually: external review of …";
   *instead* "Performed external attack-surface reviews of public-sector networks as part of a
   five-person team."
