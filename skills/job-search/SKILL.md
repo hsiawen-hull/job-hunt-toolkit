@@ -165,8 +165,8 @@ page in under a minute. Accuracy rules decide *what* goes on the page; they are 
 - **No process wording.** How the work was checked or kept safe (verified against primary
   sources, human-validated, sanitized, synthetic, privacy-first) belongs in the inventory, not
   on the resume, unless the posting asks for it. Honesty means leaving a claim out or scoping
-  it once, not hedging every line. Scope a home lab once, in its heading ("Home lab: …"),
-  instead of tagging each skill "(lab)".
+  it once, not hedging every line. Describe a lab once, in its heading, instead of tagging
+  each skill "(lab)", and ask what kind of lab it is before naming it.
 - **No defensive or tangled sentences.** If a line needs a colon, parentheses and a
   qualifier to be accurate, rewrite it as a simpler, smaller claim. *Not* "Scanned 40
   sites as one of a team of 5, each scanning individually: external review of …";

@@ -70,10 +70,14 @@ job title.
 - Leave out what any candidate has (Microsoft Office, email, generic lookups) unless the
   posting asks for it.
 
-## Projects and home labs
+## Projects and labs
 
-- Heading names the project and its scope once: `**Home lab: segmented network (Proxmox,
-  FortiGate)**`. Bullets say what was built or tested and what it showed.
+- **Ask what the lab is before naming it.** A home lab, a school lab, an employer's test
+  environment and a teaching environment the user built for others are different claims, and
+  calling an enterprise environment a "home lab" undersells it. Use the user's description.
+- Heading names the project and what kind of lab it is, once: `**Home lab: segmented network
+  (Proxmox, FortiGate)**` or `**Enterprise security lab: teaching environment (Proxmox,
+  FortiGate)**`. Bullets say what was built or tested, who uses it, and what it showed.
 - At least two for students. Link a public repo or write-up when one exists and is clean.
 - A capstone or project in progress says so once, with the expected date.
 
