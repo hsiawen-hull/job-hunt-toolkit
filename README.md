@@ -5,7 +5,7 @@ pair:
 
 | Skill | What it does |
 |---|---|
-| [`job-search`](skills/job-search/SKILL.md) | 1. Takes in your resume and background and builds a claims inventory. 2. Asks for example roles and builds a target profile, including your location and remote / hybrid / in-person limits (early-career candidates are steered to keep hybrid and in-person roles in scope, since they likely draw fewer applicants). 3. Searches employers' own careers sites, records location and work mode for each match, and refines the list with you. 4. Tailors a resume (and cover letter if asked) to the chosen role, using only confirmed claims. |
+| [`job-search`](skills/job-search/SKILL.md) | 1. Takes in your resume and background and builds a claims inventory. 2. Asks for example roles and builds a target profile, including your location and remote / hybrid / in-person limits (early-career candidates are steered to keep hybrid and in-person roles in scope, since they likely draw fewer applicants). 3. Searches employers' own careers sites, records location and work mode for each match, and refines the list with you. 4. Tailors a resume (and cover letter if asked) to the chosen role, using only confirmed claims and the [technical resume rules](skills/job-search/references/technical-resume.md). |
 | [`interview-panel-brief`](skills/interview-panel-brief/SKILL.md) | Once you have an interview: researches the people named on your invite (public professional information only) and builds a sourced one-card-per-person PDF brief, with prep notes tied to the posting and your resume. |
 
 `job-search` hands off to `interview-panel-brief` when an interview is scheduled, and they

@@ -142,6 +142,10 @@ work modes and commute limit, deal-breakers. Have the user confirm it.
 
 ### How the resume should read
 
+For technical roles (security, IT, network, engineering), also follow
+[`references/technical-resume.md`](references/technical-resume.md): page layout, section order
+by career stage, bullet and skills format, projects and labs, and security-specific limits.
+
 The reader is a recruiter or hiring manager outside the user's organization who will skim the
 page in under a minute. Accuracy rules decide *what* goes on the page; they are not wording.
 
