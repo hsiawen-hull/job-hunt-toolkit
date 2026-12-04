@@ -125,6 +125,8 @@ work modes and commute limit, deal-breakers. Have the user confirm it.
    - Every claim must come from the inventory. Put `[CONFIRM: …]` on anything not yet
      confirmed, and don't build or hand over a draft while one remains.
    - Keep the user's phrasing rules (step 1). Don't inflate titles, numbers or tools.
+   - Write it to the rules in **How the resume should read** below, then run its read-through
+     check before showing anything.
 3. Show the user the draft and the requirement map, including what was left out and why.
    Revise until they approve.
 4. Build the final file in the format the user submits (usually `.docx`), reusing the styles
@@ -137,6 +139,53 @@ work modes and commute limit, deal-breakers. Have the user confirm it.
 6. Log the submitted version when the user applies (company, req number, date, file). If a
    submitted resume later turns out to contain an error, record it and make a corrected copy;
    don't touch the submitted file.
+
+### How the resume should read
+
+The reader is a recruiter or hiring manager outside the user's organization who will skim the
+page in under a minute. Accuracy rules decide *what* goes on the page; they are not wording.
+
+- **Length.** One page for anyone with under about five years in the field; two at most
+  otherwise. Cut weaker lines rather than shrink margins or font.
+- **Summary: two or three lines.** Target role, the two or three strongest qualifications for
+  this posting, and what the user brings. Don't repeat job titles and employers that appear
+  just below, and don't list tasks.
+- **Bullets: action, what, result or scale.** Start with a strong verb; present tense for the
+  current role, past tense for earlier ones. One line where possible, two at most. Three to
+  five bullets for the most relevant role, one or two for unrelated roles. Lead each role with
+  the bullet that best matches the posting.
+- **Plain terms an outsider knows.** Replace internal labels (priority codes, team names,
+  internal tool or report names, acronyms the posting doesn't use) with the plain equivalent.
+  *Not* "classify each asset by P1-P4 criticality"; *instead* "prioritize assets by business
+  criticality."
+- **No process wording.** How the work was checked or kept safe (verified against primary
+  sources, human-validated, sanitized, synthetic, privacy-first) belongs in the inventory, not
+  on the resume, unless the posting asks for it. Honesty means leaving a claim out or scoping
+  it once, not hedging every line. Scope a home lab once, in its heading ("Home lab: …"),
+  instead of tagging each skill "(lab)".
+- **No defensive or tangled sentences.** If a line needs a colon, parentheses and a
+  qualifier to be accurate, rewrite it as a simpler, smaller claim. *Not* "Scanned 73
+  sites as one of a team of 5, each scanning individually: external review of …";
+  *instead* "Performed external attack-surface reviews of public-sector networks as part of a
+  five-person team."
+- **Skills: three or four grouped lines,** limited to what the posting asks for or the bullets
+  prove. Drop generic utilities and self-undercutting qualifiers ("basic", "familiar with").
+  If a skill needs a qualifier to be true, move it to a project bullet that shows what was
+  done.
+- **Consistent layout.** Every role line has the same fields in the same order (title,
+  employer, city and state, dates), dates in one format, and the same tense pattern.
+  Contact line: city and state, phone, email, LinkedIn; no street address or ZIP code.
+- **Early-career candidates.** Keep unrelated jobs when experience is short (they show
+  reliability and tenure) with one bullet on transferable skills: training others, customer
+  escalations, leadership, with a number if there is one. Put projects that prove
+  hands-on skills right after experience. Put certifications and education near the top only
+  when they are stronger than the experience.
+
+**Read-through check** (do this on the rendered page, not the Markdown): read it as the
+hiring manager. Flag any line an outsider would not understand, any line over two lines, any
+word that describes your own process, any repeated fact, any qualifier that weakens a
+confirmed claim, and any inconsistency in the role lines or dates. Fix them, then show the
+user.
 
 ## 5. Hand-off: interview scheduled
 
